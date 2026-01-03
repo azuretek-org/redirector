@@ -1,0 +1,22 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "redirector",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-01-03",
+	"observability": {
+		"enabled": true
+	},
+	"kv_namespaces": [
+		{
+			"binding": "REDIRECT_RULES",
+			"id": "d235921724ca442f84e165db2efb7e8d",
+			"preview_id": "d235921724ca442f84e165db2efb7e8d"
+		}
+	],
+	"routes": [
+		{
+			"pattern": "az32.org",
+			"custom_domain": true
+		}
+	]
+}
